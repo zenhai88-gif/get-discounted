@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T16:48:36.022Z",
+  "lastUpdated": "2026-12-02T22:12:25.686Z",
   "source": "Compiled from official Malaysian bank promotion pages",
   "promos": [
     {
@@ -693,14 +693,14 @@
       "source": "scraped"
     },
     {
-      "merchant": "please click",
+      "merchant": "click here",
       "cat": "Shopping",
       "bank": "RHB",
       "card": "RHB Credit Cards",
-      "offer": "please click",
+      "offer": "click here",
       "expiry": "2026-12-31",
-      "link": "https://www.rhbgroup.com/-/media/Files/card/merchants/Nov26/VCARS-Specialist-Contact.pdf",
-      "id": "rhb-please-click",
+      "link": "https://www.rhbgroup.com/-/media/Files/card/merchants/Royal-Caribbean-Cruise/Contact-royal-caribbean.pdf",
+      "id": "rhb-click-here",
       "source": "scraped"
     },
     {
@@ -710,8 +710,19 @@
       "card": "RHB Credit Cards",
       "offer": "Terms and Conditions",
       "expiry": "2026-12-31",
-      "link": "https://www.rhbgroup.com/-/media/Files/card/merchants/Nov26/VCARS-Specialist-2026_Promo-TnC.pdf",
+      "link": "https://www.rhbgroup.com/-/media/Files/card/merchants/Royal-Caribbean-Cruise/tnc-royal-caribbean.pdf",
       "id": "rhb-terms-and-conditions",
+      "source": "scraped"
+    },
+    {
+      "merchant": "Experian offer page",
+      "cat": "Shopping",
+      "bank": "RHB",
+      "card": "RHB Credit Cards",
+      "offer": "Experian offer page",
+      "expiry": "2026-12-31",
+      "link": "https://consumer.experian.com.my/home/rhb",
+      "id": "rhb-experian-offer-page",
       "source": "scraped"
     }
   ]
