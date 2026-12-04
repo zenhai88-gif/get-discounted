@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T22:12:25.686Z",
+  "lastUpdated": "2026-12-04T01:34:36.352Z",
   "source": "Compiled from official Malaysian bank promotion pages",
   "promos": [
     {
@@ -693,14 +693,25 @@
       "source": "scraped"
     },
     {
-      "merchant": "click here",
+      "merchant": "https://www.bayusomerset.com/pages/our-stores",
       "cat": "Shopping",
       "bank": "RHB",
       "card": "RHB Credit Cards",
-      "offer": "click here",
+      "offer": "https://www.bayusomerset.com/pages/our-stores",
       "expiry": "2026-12-31",
-      "link": "https://www.rhbgroup.com/-/media/Files/card/merchants/Royal-Caribbean-Cruise/Contact-royal-caribbean.pdf",
-      "id": "rhb-click-here",
+      "link": "https://www.bayusomerset.com/pages/our-stores",
+      "id": "rhb-https-www-bayusomerset-com-pages-our-sto",
+      "source": "scraped"
+    },
+    {
+      "merchant": "here",
+      "cat": "Shopping",
+      "bank": "RHB",
+      "card": "RHB Credit Cards",
+      "offer": "here",
+      "expiry": "2026-12-31",
+      "link": "https://www.rhbgroup.com/-/media/files/card/merchants/Bayu-Somerset/contact-Bayu-Somerset.pdf",
+      "id": "rhb-here",
       "source": "scraped"
     },
     {
@@ -710,19 +721,19 @@
       "card": "RHB Credit Cards",
       "offer": "Terms and Conditions",
       "expiry": "2026-12-31",
-      "link": "https://www.rhbgroup.com/-/media/Files/card/merchants/Royal-Caribbean-Cruise/tnc-royal-caribbean.pdf",
+      "link": "https://www.rhbgroup.com/-/media/files/card/merchants/Bayu-Somerset/terms-Bayu-Somerset_Visa.pdf",
       "id": "rhb-terms-and-conditions",
       "source": "scraped"
     },
     {
-      "merchant": "Experian offer page",
+      "merchant": "https://www.expedia.com.my/visa",
       "cat": "Shopping",
       "bank": "RHB",
       "card": "RHB Credit Cards",
-      "offer": "Experian offer page",
-      "expiry": "2026-12-31",
-      "link": "https://consumer.experian.com.my/home/rhb",
-      "id": "rhb-experian-offer-page",
+      "offer": "https://www.expedia.com.my/visa",
+      "expiry": "2026-12-01",
+      "link": "https://www.expedia.com.my/visa",
+      "id": "rhb-https-www-expedia-com-my-visa",
       "source": "scraped"
     }
   ]
