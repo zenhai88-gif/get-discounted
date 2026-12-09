@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T11:27:13.546Z",
+  "lastUpdated": "2026-12-09T12:08:15.198Z",
   "source": "Compiled from official Malaysian bank promotion pages",
   "promos": [
     {
@@ -693,25 +693,14 @@
       "source": "scraped"
     },
     {
-      "merchant": "https://www.bayusomerset.com/pages/our-stores",
+      "merchant": "please click",
       "cat": "Shopping",
       "bank": "RHB",
       "card": "RHB Credit Cards",
-      "offer": "https://www.bayusomerset.com/pages/our-stores",
+      "offer": "please click",
       "expiry": "2026-12-31",
-      "link": "https://www.bayusomerset.com/pages/our-stores",
-      "id": "rhb-https-www-bayusomerset-com-pages-our-sto",
-      "source": "scraped"
-    },
-    {
-      "merchant": "here",
-      "cat": "Shopping",
-      "bank": "RHB",
-      "card": "RHB Credit Cards",
-      "offer": "here",
-      "expiry": "2026-12-31",
-      "link": "https://www.rhbgroup.com/-/media/files/card/merchants/Bayu-Somerset/contact-Bayu-Somerset.pdf",
-      "id": "rhb-here",
+      "link": "https://www.rhbgroup.com/-/media/files/card/merchants/energy-elite/contact-energy-elite-5pc-off-ev-chargers.pdf",
+      "id": "rhb-please-click",
       "source": "scraped"
     },
     {
@@ -721,19 +710,19 @@
       "card": "RHB Credit Cards",
       "offer": "Terms and Conditions",
       "expiry": "2026-12-31",
-      "link": "https://www.rhbgroup.com/-/media/files/card/merchants/Bayu-Somerset/terms-Bayu-Somerset_Visa.pdf",
+      "link": "https://www.rhbgroup.com/-/media/Files/card/merchants/energy-elite/Energi-Elite-2026_Promo-TnC.pdf",
       "id": "rhb-terms-and-conditions",
       "source": "scraped"
     },
     {
-      "merchant": "https://www.expedia.com.my/visa",
+      "merchant": "https://www.ripcurl.my",
       "cat": "Shopping",
       "bank": "RHB",
       "card": "RHB Credit Cards",
-      "offer": "https://www.expedia.com.my/visa",
-      "expiry": "2026-12-01",
-      "link": "https://www.expedia.com.my/visa",
-      "id": "rhb-https-www-expedia-com-my-visa",
+      "offer": "https://www.ripcurl.my",
+      "expiry": "2026-12-31",
+      "link": "https://www.ripcurl.my/",
+      "id": "rhb-https-www-ripcurl-my",
       "source": "scraped"
     }
   ]
