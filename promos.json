@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T07:09:20.108Z",
+  "lastUpdated": "2026-12-23T06:43:25.233Z",
   "source": "Compiled from official Malaysian bank promotion pages",
   "promos": [
     {
@@ -693,14 +693,14 @@
       "source": "scraped"
     },
     {
-      "merchant": "please click",
+      "merchant": "click here",
       "cat": "Shopping",
       "bank": "RHB",
       "card": "RHB Credit Cards",
-      "offer": "please click",
+      "offer": "click here",
       "expiry": "2026-12-31",
-      "link": "https://www.rhbgroup.com/-/media/files/card/merchants/energy-elite/contact-energy-elite-5pc-off-ev-chargers.pdf",
-      "id": "rhb-please-click",
+      "link": "https://www.rhbgroup.com/-/media/files/card/merchants/tiffin-hall/contact-tiffin-hall.pdf",
+      "id": "rhb-click-here",
       "source": "scraped"
     },
     {
@@ -710,19 +710,8 @@
       "card": "RHB Credit Cards",
       "offer": "Terms and Conditions",
       "expiry": "2026-12-31",
-      "link": "https://www.rhbgroup.com/-/media/Files/card/merchants/energy-elite/Energi-Elite-2026_Promo-TnC.pdf",
+      "link": "https://www.rhbgroup.com/-/media/files/card/merchants/tiffin-hall/terms-tiffin-hall.pdf",
       "id": "rhb-terms-and-conditions",
-      "source": "scraped"
-    },
-    {
-      "merchant": "https://www.ripcurl.my",
-      "cat": "Shopping",
-      "bank": "RHB",
-      "card": "RHB Credit Cards",
-      "offer": "https://www.ripcurl.my",
-      "expiry": "2026-12-31",
-      "link": "https://www.ripcurl.my/",
-      "id": "rhb-https-www-ripcurl-my",
       "source": "scraped"
     }
   ]
