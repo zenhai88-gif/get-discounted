@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T06:53:18.329Z",
+  "lastUpdated": "2026-12-25T07:11:38.305Z",
   "source": "Compiled from official Malaysian bank promotion pages",
   "promos": [
     {
@@ -693,14 +693,14 @@
       "source": "scraped"
     },
     {
-      "merchant": "click here",
+      "merchant": "please click",
       "cat": "Shopping",
       "bank": "RHB",
       "card": "RHB Credit Cards",
-      "offer": "click here",
+      "offer": "please click",
       "expiry": "2026-12-31",
-      "link": "https://www.rhbgroup.com/-/media/files/card/merchants/tiffin-hall/contact-tiffin-hall.pdf",
-      "id": "rhb-click-here",
+      "link": "https://www.rhbgroup.com/-/media/Files/card/merchants/EBIXON/Ebixon-contact.pdf",
+      "id": "rhb-please-click",
       "source": "scraped"
     },
     {
@@ -710,7 +710,7 @@
       "card": "RHB Credit Cards",
       "offer": "Terms and Conditions",
       "expiry": "2026-12-31",
-      "link": "https://www.rhbgroup.com/-/media/files/card/merchants/tiffin-hall/terms-tiffin-hall.pdf",
+      "link": "https://www.rhbgroup.com/-/media/Files/card/merchants/EBIXON/Ebixon_Promo-TnC.pdf",
       "id": "rhb-terms-and-conditions",
       "source": "scraped"
     }
