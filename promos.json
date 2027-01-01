@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T07:32:09.777Z",
+  "lastUpdated": "2027-01-01T07:45:19.848Z",
   "source": "Compiled from official Malaysian bank promotion pages",
   "promos": [
     {
@@ -566,7 +566,7 @@
       "bank": "RHB",
       "card": "RHB Credit Cards",
       "offer": "Personal",
-      "expiry": "2026-12-31",
+      "expiry": "2027-12-31",
       "link": "https://www.rhbgroup.com/overview/personal/index.html",
       "id": "rhb-personal",
       "source": "scraped"
@@ -577,7 +577,7 @@
       "bank": "RHB",
       "card": "RHB Credit Cards",
       "offer": "Business",
-      "expiry": "2026-12-31",
+      "expiry": "2027-12-31",
       "link": "https://www.rhbgroup.com/overview/business/index.html",
       "id": "rhb-business",
       "source": "scraped"
@@ -588,7 +588,7 @@
       "bank": "RHB",
       "card": "RHB Credit Cards",
       "offer": "Private",
-      "expiry": "2026-12-31",
+      "expiry": "2027-12-31",
       "link": "https://www.rhbgroup.com/overview/private/index.html",
       "id": "rhb-private",
       "source": "scraped"
@@ -599,7 +599,7 @@
       "bank": "RHB",
       "card": "RHB Credit Cards",
       "offer": "Premier",
-      "expiry": "2026-12-31",
+      "expiry": "2027-12-31",
       "link": "https://www.rhbgroup.com/overview/premier/index.html?utm_source=toggle&utm_id=homepage&utm_content=premierbanking",
       "id": "rhb-premier",
       "source": "scraped"
@@ -610,7 +610,7 @@
       "bank": "RHB",
       "card": "RHB Credit Cards",
       "offer": "Corporate",
-      "expiry": "2026-12-31",
+      "expiry": "2027-12-31",
       "link": "https://www.rhbgroup.com/corporate/index.html",
       "id": "rhb-corporate",
       "source": "scraped"
@@ -621,7 +621,7 @@
       "bank": "RHB",
       "card": "RHB Credit Cards",
       "offer": "Islamic",
-      "expiry": "2026-12-31",
+      "expiry": "2027-12-31",
       "link": "https://www.rhbgroup.com/overview/islamic/index.html",
       "id": "rhb-islamic",
       "source": "scraped"
@@ -632,7 +632,7 @@
       "bank": "RHB",
       "card": "RHB Credit Cards",
       "offer": "Investor Relations",
-      "expiry": "2026-12-31",
+      "expiry": "2027-12-31",
       "link": "https://www.rhbgroup.com/investor-relations/overview/key-financial-information/index.html",
       "id": "rhb-investor-relations",
       "source": "scraped"
@@ -643,7 +643,7 @@
       "bank": "RHB",
       "card": "RHB Credit Cards",
       "offer": "Contact",
-      "expiry": "2026-12-31",
+      "expiry": "2027-12-31",
       "link": "https://www.rhbgroup.com/others/contact-us/index.html",
       "id": "rhb-contact",
       "source": "scraped"
@@ -654,7 +654,7 @@
       "bank": "RHB",
       "card": "RHB Credit Cards",
       "offer": "Locate",
-      "expiry": "2026-12-31",
+      "expiry": "2027-12-31",
       "link": "https://www.rhbgroup.com/locate/index.html",
       "id": "rhb-locate",
       "source": "scraped"
@@ -665,7 +665,7 @@
       "bank": "RHB",
       "card": "RHB Credit Cards",
       "offer": "Products & Services",
-      "expiry": "2026-12-31",
+      "expiry": "2027-12-31",
       "link": "https://www.rhbgroup.com/products-services/index.html",
       "id": "rhb-products-services",
       "source": "scraped"
@@ -676,7 +676,7 @@
       "bank": "RHB",
       "card": "RHB Credit Cards",
       "offer": "Promotions",
-      "expiry": "2026-12-31",
+      "expiry": "2027-12-31",
       "link": "https://www.rhbgroup.com/latest-promotions/index.html",
       "id": "rhb-promotions",
       "source": "scraped"
@@ -687,7 +687,7 @@
       "bank": "RHB",
       "card": "RHB Credit Cards",
       "offer": "Learn@RHB",
-      "expiry": "2026-12-31",
+      "expiry": "2027-12-31",
       "link": "https://www.rhbgroup.com/learn/index.html",
       "id": "rhb-learn-rhb",
       "source": "scraped"
@@ -698,7 +698,7 @@
       "bank": "RHB",
       "card": "RHB Credit Cards",
       "offer": "please click",
-      "expiry": "2026-12-31",
+      "expiry": "2027-12-31",
       "link": "https://www.rhbgroup.com/-/media/Files/card/merchants/EBIXON/Ebixon-contact.pdf",
       "id": "rhb-please-click",
       "source": "scraped"
@@ -709,7 +709,7 @@
       "bank": "RHB",
       "card": "RHB Credit Cards",
       "offer": "Terms and Conditions",
-      "expiry": "2026-12-31",
+      "expiry": "2027-12-31",
       "link": "https://www.rhbgroup.com/-/media/Files/card/merchants/EBIXON/Ebixon_Promo-TnC.pdf",
       "id": "rhb-terms-and-conditions",
       "source": "scraped"
